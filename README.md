@@ -2,11 +2,10 @@
 
 <p align="center">
   My name is <strong>Dmitrii</strong>.<br>
-  I'm a <strong>beginner backend developer</strong> from Russia.<br>
+  I'm a <strong>backend developer</strong> from Russia.<br>
   Currently studying <strong>Software Engineering</strong> at <strong>ITMO University</strong>.<br>
   <br>
    <strong>Mentor in C++ Programming Course</strong> at ITMO SE<br>
-   <strong>Backend Developer Intern</strong> at <strong>Yandex</strong><br>
 </p>
 
 ---
