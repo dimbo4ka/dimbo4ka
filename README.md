@@ -2,7 +2,7 @@
 
 <p align="center">
   My name is <strong>Dmitrii</strong>.<br>
-  I'm a <strong>backend developer</strong> from Russia.<br>
+  I'm a <strong>backend developer</strong>.<br>
   Currently studying <strong>Software Engineering</strong> at <strong>ITMO University</strong>.<br>
   <br>
     <strong>Ex-C++ Developer at Yandex (ClickHouse team)</strong><br>
