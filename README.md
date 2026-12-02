@@ -6,10 +6,8 @@
   Currently studying <strong>Software Engineering</strong> at <strong>ITMO University</strong>.<br>
   <br>
     <strong>Ex-C++ Developer at Yandex (ClickHouse team)</strong><br>
-    <strong>Go Developer Intern at T-Bank</strong><br>
+    <strong>Ex-Go Developer Intern at T-Bank</strong><br>
   <br>
-  <br>
-   <strong>Mentor in C++ Programming Course</strong> at ITMO SE<br>
 </p>
 
 ---
